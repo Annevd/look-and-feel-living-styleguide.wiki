@@ -1,1 +1,1 @@
- mn 
+De site staat live en is up-to-date via de GitHub livelink.
