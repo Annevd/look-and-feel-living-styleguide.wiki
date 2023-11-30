@@ -1,1 +1,3 @@
-bhj
+In de analysefase van deze opdracht hebben wij als groep een Miro board gemaakt waar wij de huidige website van OBA hebben geanalyseerd en onze bevindingen hebben gedocumenteerd. Op het board zijn screenshots en voorbeelden te zien van elke categorie. Op basis hiervan zijn wij begonnen met het ontwerpen en realiseren van onze living styleguide.
+
+Zie deze [link](https://miro.com/app/board/uXjVNPzWT5c=/) voor ons Miro board met daarin de Interface inventory.
