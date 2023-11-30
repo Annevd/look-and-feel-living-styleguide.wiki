@@ -1,1 +1,1 @@
-jkn
+We zijn begonnen met het bouwen van een start template. Deze hebben Yu Jing en Lisa gemaakt. In dit template heeft iedereen daarna hun eigen code voor hun onderdeel geschreven.
